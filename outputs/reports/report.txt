@@ -1,0 +1,44 @@
+AI DATA ANALYST � SUMMARY REPORT
+========================================
+
+KEY INSIGHTS
+----------------------------------------
+1. Between 2024-01-01 and 2024-12-30, total revenue reached $403,013.38 across 4,884 units sold.
+
+2. 'Standing Desk' is the top-performing product by revenue, and the 'Furniture' category leads overall sales.
+
+3. The 'West' region generates the most revenue, making it the strongest current market.
+
+4. Average customer satisfaction sits at 4.15/5.0.
+
+5. Revenue shows a statistically noticeable upward trend (~$5.11/day increase, R�=0.05), suggesting sustained growth.
+
+6. Detected 10 anomalous transaction(s) with unusually high or low revenue � these are worth a manual review, as they may indicate data entry errors, bulk orders, or promotional spikes.
+
+7. The 'Furniture' category alone accounts for 78.6% of total revenue, indicating some concentration risk if that category underperforms.
+
+
+RAW SUMMARY STATISTICS
+----------------------------------------
+total_revenue: 403013.38
+total_units_sold: 4884
+average_order_value: 806.03
+average_satisfaction: 4.15
+top_product_by_revenue: Standing Desk
+top_category_by_revenue: Furniture
+best_region: West
+date_range: (datetime.date(2024, 1, 1), datetime.date(2024, 12, 30))
+
+TOP ANOMALIES (by |z-score|)
+----------------------------------------
+      Date       Product  Revenue  z_score
+2024-06-10     Desk Lamp  6245.68 5.198608
+2024-11-10 Standing Desk  5247.22 4.244392
+2024-11-26 Standing Desk  5227.84 4.225871
+2024-10-29 Standing Desk  5163.48 4.164363
+2024-11-06 Standing Desk  4841.09 3.856259
+2024-08-13 Standing Desk  4817.46 3.833676
+2024-10-31 Standing Desk  4609.64 3.635065
+2024-11-03 Standing Desk  4448.48 3.481047
+2024-07-19 Standing Desk  4263.75 3.304503
+2024-10-06 Standing Desk  4174.95 3.219637
